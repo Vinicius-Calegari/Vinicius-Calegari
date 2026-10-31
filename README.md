@@ -4,13 +4,17 @@ Desenvolvedor **Front-end**, estudante de **Engenharia de Controle e Automação
 
 Meu foco é desenvolvimento de interfaces e aplicações web, principalmente com **React, TypeScript e JavaScript**. Nos meus projetos também já trabalhei com PHP, C#/.NET, MySQL, PostgreSQL e Supabase para entender melhor integração com APIs, dados e regras de negócio.
 
-## Projetos
+## Projetos publicados
 
-- [AtmosIQ](https://github.com/Vinicius-Calegari/AtmosIQ) — aplicação climática em React + TypeScript.
-- [Salgados Rosilene](https://github.com/Vinicius-Calegari/Portfolio/tree/salgados-rosilene) — sistema de encomendas em React/TypeScript + Supabase.
-- [MS Barbearia](https://github.com/Vinicius-Calegari/MS--Barberaria) — sistema de agendamento e gestão em PHP/MySQL.
-- [CapitalSync](https://github.com/Vinicius-Calegari/CapitalSync) — aplicação financeira com frontend e API em C#/.NET.
-- [SmartGate Arduino](https://github.com/Vinicius-Calegari/SmartGate-Arduino) — protótipo de cancela com sensores e máquina de estados.
+| Projeto | Repositório | Ver aplicação |
+| --- | --- | --- |
+| AtmosIQ | [Código](https://github.com/Vinicius-Calegari/AtmosIQ) | [GitHub Pages](https://vinicius-calegari.github.io/AtmosIQ/) |
+| Salgados Rosilene | [Código](https://github.com/Vinicius-Calegari/Portfolio/tree/salgados-rosilene) | [Render](https://portfolio-j8k2.onrender.com) |
+| MS Barbearia | [Código PHP/MySQL](https://github.com/Vinicius-Calegari/MS--Barberaria/tree/deploy/render-free-2026) | [Render](https://ms-barbearia.onrender.com) |
+| CapitalSync | [Código .NET](https://github.com/Vinicius-Calegari/CapitalSync/tree/deploy/render-free-2026) | [Render](https://capitalsync-7rpj.onrender.com) |
+| Atlas do Corpo Humano 3D | [Código](https://github.com/Vinicius-Calegari/atlas-corpo-humano-3d) | [Render](https://atlas-corpo-humano-3d.onrender.com) |
+| SmartGate Arduino | [Código](https://github.com/Vinicius-Calegari/SmartGate-Arduino) | Protótipo de automação |
+
 
 ## Tecnologias
 
