@@ -25,5 +25,5 @@ Meu foco é desenvolvimento de interfaces e aplicações web, principalmente com
 ## Links
 
 - Portfólio: https://viniciuscalegari.netlify.app
-- LinkedIn: https://br.linkedin.com/in/vin%C3%ADcius-calegari
+- LinkedIn: https://www.linkedin.com/in/vinicius-calegari-dev
 - E-mail: viniciusandradecalegari@gmail.com
