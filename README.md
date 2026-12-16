@@ -1,6 +1,6 @@
 ## Vinícius Calegari
 
-Estudante de **Engenharia de Controle e Automação na UFLA** e Técnico em Informática.
+Estudante de **Engenharia de Controle e Automação na UFLA** e Técnico em Informática.  
 Escrevo firmware para **ESP32 e Arduino** e interfaces em **React e React Native**.
 
 Procuro estágio ou vaga júnior em automação, controle de processos ou desenvolvimento, remoto ou presencial em Lavras/MG.
@@ -11,11 +11,11 @@ Procuro estágio ou vaga júnior em automação, controle de processos ou desenv
 
 ### Hardware e automação
 
-**[carrinho-rc](https://github.com/Vinicius-Calegari/carrinho-rc)** · ESP32, C++, React Native
-Carrinho RC com firmware em Bluetooth Clássico e BLE ao mesmo tempo, controle pelo navegador (Web Bluetooth) e por app Android. Ponte H L298N com 4 motores DC, tração diferencial e parada de emergência.
+**[carrinho-rc](https://github.com/Vinicius-Calegari/carrinho-rc)** · ESP32, C++, React Native  
+Carrinho RC com firmware em Bluetooth Clássico e BLE ao mesmo tempo, controle pelo navegador (Web Bluetooth) e por app Android. Ponte H L298N com 4 motores DC, tração diferencial e parada de emergência.  
 [Controle web](https://vinicius-calegari.github.io/carrinho-rc/)
 
-**[SmartGate-Arduino](https://github.com/Vinicius-Calegari/SmartGate-Arduino)** · Arduino, C++
+**[SmartGate-Arduino](https://github.com/Vinicius-Calegari/SmartGate-Arduino)** · Arduino, C++  
 Cancela automática bidirecional: dois sensores ultrassônicos e uma máquina de estados identificam o sentido de passagem. O servo abre e fecha aos poucos, e a cancela reabre se aparecer um obstáculo durante o fechamento.
 
 ### Sistemas web
@@ -33,7 +33,7 @@ Os sites no Render usam o plano gratuito e podem levar uns 15 s para abrir.
 
 ### Ferramentas
 
-**Embarcados:** ESP32 · Arduino · C++ · Bluetooth Clássico e BLE · ponte H · sensores ultrassônicos · servo
-**Interfaces:** React · React Native · TypeScript · JavaScript · HTML · CSS
-**Back-end e dados:** C# / .NET · PHP · MySQL · PostgreSQL · Supabase · APIs REST
-**Fluxo:** Git · GitHub · GitHub Actions
+- **Embarcados:** ESP32 · Arduino · C++ · Bluetooth Clássico e BLE · ponte H · sensores ultrassônicos · servo
+- **Interfaces:** React · React Native · TypeScript · JavaScript · HTML · CSS
+- **Back-end e dados:** C# / .NET · PHP · MySQL · PostgreSQL · Supabase · APIs REST
+- **Fluxo:** Git · GitHub · GitHub Actions
