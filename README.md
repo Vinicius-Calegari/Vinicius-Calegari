@@ -48,3 +48,4 @@ Os sites no Render usam o plano gratuito e podem levar uns 15 s para abrir.
 - **Interfaces:** React · React Native · TypeScript · JavaScript · HTML · CSS
 - **Back-end e dados:** C# / .NET · PHP · MySQL · PostgreSQL · Supabase · APIs REST
 - **Fluxo:** Git · GitHub · GitHub Actions
+- **Inteligência artificial:** Claude Code · ChatGPT · GitHub Copilot · Gemini · engenharia de prompt
